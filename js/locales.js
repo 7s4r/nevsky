@@ -20,7 +20,7 @@ window.locales = {
     'hero.cta2': "Soutenir l'église",
     'about.title': 'Histoire de notre église',
     'about.p1':
-      'Au milieu du XIXᵉ siècle, une importante communauté russe s’installe à Pau, séduite par la réputation curative du climat béarnais. À l’initiative du père Hérodien, aumônier de cette colonie, une souscription de 65 000 francs est levée auprès des aristocrates russes du Béarn : le prince Doundoukoff-Korsakoff, le comte Mouravieff-Amoursky, le général Timacheff, Basile Narychkine, Théodore Rioumine… soit une soixantaine de familles au total. En 1867, l’église Saint‑Alexandre‑Nevsky voit le jour. Elle est aujourd’hui considérée comme la troisième plus ancienne église orthodoxe russe de France, après celles de Nice (1860) et de Paris (1861). Elle est dédiée à saint Alexandre Nevsky, prince de Novgorod et vainqueur de la bataille de la Neva (1240), et témoigne depuis plus de 150 ans des liens profonds entre le Béarn et la Russie.',
+      'Au milieu du XIXᵉ siècle, une importante communauté russe s’installe à Pau, séduite par la réputation curative du climat béarnais. Une souscription de 65 000 francs est levée auprès des aristocrates russes du Béarn : le prince Doundoukoff-Korsakoff, le comte Mouravieff-Amoursky, le général Timacheff, Basile Narychkine, Théodore Rioumine… soit une soixantaine de familles au total. Le hiéromoine Nestor (Sass), nommé à Pau en novembre 1866, est le premier recteur de la paroisse ; le père Hérodion le sera de 1874 à 1895. L’église Saint‑Alexandre‑Nevsky est inaugurée le 28 décembre 1867 (16 décembre selon le calendrier julien). Elle est aujourd’hui considérée comme la troisième plus ancienne église orthodoxe russe de France, après celles de Nice (1860) et de Paris (1861). Elle est dédiée à saint Alexandre Nevsky, prince de Novgorod et vainqueur de la bataille de la Neva (1240), et témoigne depuis plus de 150 ans des liens profonds entre le Béarn et la Russie.',
     'about.p2':
       'Commandée depuis Saint‑Pétersbourg, elle est confiée à un architecte local, Lucien Cottet (1842-1919), qui livre un résultat éloigné des églises russes traditionnelles. Discrète, nichée dans un jardin bordé de palmiers, elle ne possède ni dômes traditionnels ni façades ostentatoires. Seule une croix orthodoxe à huit branches surmonte la façade, avec un buste du Christ au-dessus de l’entrée, sculpté par Jean Rolland-Bouttier. Le fronton porte un œil rayonnant inscrit dans un triangle, symbole du divin. À l’intérieur, l’iconostase de 1867, signée par le peintre iconographe Vassili Pecheronoff, provient de Saint‑Pétersbourg et rappelle l’origine de ses fondateurs.',
     'about.cards.history.title': 'Un patrimoine depuis 1867',
@@ -82,6 +82,7 @@ window.locales = {
     'verse.fallback.ref': 'Jean 3, 16',
     'verse.version': 'Bible Crampon 1923',
     'lectures.latest': 'Dernières lectures',
+    'about.source': 'Source : Inventaire général du patrimoine culturel, Région Nouvelle-Aquitaine, dossier IA64002298 (C. Devos, 2014), d’après le Mémorial des Pyrénées du 7 janvier 1868.',
     'about.patron': 'Découvrir saint Alexandre Nevsky, notre saint patron →',
     'about.patron.href': 'saint-alexandre-nevsky.html',
     'events.firstvisit': 'Première visite ? Ce qu’il faut savoir →',
@@ -160,7 +161,7 @@ window.locales = {
     'hero.cta2': 'Поддержать храм',
     'about.title': 'Наш приход',
     'about.p1':
-      'В середине XIX века в По поселилась большая русская община, которую привлекла слава целебного беарнского климата. По инициативе отца Иродиона, священника этой колонии, среди русской аристократии Беарна была собрана подписка в 65 000 франков: князь Дондуков-Корсаков, граф Муравьёв-Амурский, генерал Тимашев, Василий Нарышкин, Фёдор Рюмин… — всего около шестидесяти семей. В 1867 году был освящён храм святого Александра Невского. Сегодня он считается третьим по древности русским православным храмом во Франции после храмов в Ницце (1860) и Париже (1861). Храм посвящён святому Александру Невскому, князю новгородскому и победителю в Невской битве (1240), и уже более 150 лет свидетельствует о глубоких связях между Беарном и Россией.',
+      'В середине XIX века в По поселилась большая русская община, которую привлекла слава целебного беарнского климата. Среди русской аристократии Беарна была собрана подписка в 65 000 франков: князь Дондуков-Корсаков, граф Муравьёв-Амурский, генерал Тимашев, Василий Нарышкин, Фёдор Рюмин… — всего около шестидесяти семей. Первым настоятелем стал иеромонах Нестор (Засс), назначенный в По в ноябре 1866 года; отец Иродион возглавлял приход с 1874 по 1895 год. Храм святого Александра Невского был освящён 16 (28) декабря 1867 года. Сегодня он считается третьим по древности русским православным храмом во Франции после храмов в Ницце (1860) и Париже (1861). Храм посвящён святому Александру Невскому, князю новгородскому и победителю в Невской битве (1240), и уже более 150 лет свидетельствует о глубоких связях между Беарном и Россией.',
     'about.p2':
       'Храм был заказан из Санкт-Петербурга, но строительство поручили местному архитектору Люсьену Котте (1842–1919), и в итоге он получился непохожим на традиционные русские церкви. Скромный, укрытый в саду среди пальм, он не имеет ни традиционных куполов, ни пышных фасадов. Лишь восьмиконечный православный крест венчает фасад, а над входом помещён бюст Христа работы скульптора Жана Роллан-Бутье. На фронтоне — лучезарное Всевидящее око в треугольнике, символ Бога. Внутри иконостас 1867 года, написанный иконописцем Василием Пешероновым и привезённый из Санкт-Петербурга, напоминает о происхождении основателей храма.',
     'about.cards.history.title': 'Наследие с 1867 года',
@@ -221,6 +222,7 @@ window.locales = {
     'verse.fallback.ref': 'Ин. 3:16',
     'verse.version': 'Синодальный перевод',
     'lectures.latest': 'Новое',
+    'about.source': 'Источник: Генеральная опись культурного наследия региона Новая Аквитания, досье IA64002298 (С. Дево, 2014), по газете «Mémorial des Pyrénées» от 7 января 1868 года.',
     'about.patron': 'Святой Александр Невский — небесный покровитель нашего храма →',
     'about.patron.href': 'aleksandr-nevskij.html',
     'events.firstvisit': 'Впервые в храме? Что полезно знать →',
@@ -296,7 +298,7 @@ window.locales = {
     'hero.cta2': 'Support the Church',
     'about.title': 'Our Parish',
     'about.p1':
-      'In the mid-19th century, a large Russian community settled in Pau, drawn by the healing reputation of the Béarn climate. At the initiative of Father Herodian, chaplain of this colony, a subscription of 65,000 francs was raised among the Russian aristocracy of Béarn: Prince Dondukov-Korsakov, Count Muravyov-Amursky, General Timashev, Vasily Naryshkin, Fyodor Ryumin… some sixty families in all. In 1867 the Church of Saint Alexander Nevsky came into being. Today it is considered the third oldest Russian Orthodox church in France, after those of Nice (1860) and Paris (1861). It is dedicated to Saint Alexander Nevsky, prince of Novgorod and victor of the Battle of the Neva (1240), and for more than 150 years it has borne witness to the deep ties between Béarn and Russia.',
+      'In the mid-19th century, a large Russian community settled in Pau, drawn by the healing reputation of the Béarn climate. A subscription of 65,000 francs was raised among the Russian aristocracy of Béarn: Prince Dondukov-Korsakov, Count Muravyov-Amursky, General Timashev, Vasily Naryshkin, Fyodor Ryumin… some sixty families in all. Hieromonk Nestor (Sass), appointed to Pau in November 1866, was the parish’s first rector; Father Herodion would serve from 1874 to 1895. The Church of Saint Alexander Nevsky was inaugurated on 28 December 1867 (16 December in the Julian calendar). Today it is considered the third oldest Russian Orthodox church in France, after those of Nice (1860) and Paris (1861). It is dedicated to Saint Alexander Nevsky, prince of Novgorod and victor of the Battle of the Neva (1240), and for more than 150 years it has borne witness to the deep ties between Béarn and Russia.',
     'about.p2':
       'Commissioned from Saint Petersburg, it was entrusted to a local architect, Lucien Cottet (1842–1919), whose design is quite unlike traditional Russian churches. Discreet, nestled in a garden lined with palm trees, it has neither traditional domes nor ostentatious façades. Only an eight-pointed Orthodox cross crowns the façade, with a bust of Christ above the entrance by the sculptor Jean Rolland-Bouttier. The pediment bears a radiant eye within a triangle, a symbol of the divine. Inside, the iconostasis of 1867, signed by the icon painter Vasily Pecheronov, came from Saint Petersburg and recalls the origins of the church’s founders.',
     'about.cards.history.title': 'A heritage since 1867',
@@ -358,6 +360,7 @@ window.locales = {
     'verse.fallback.ref': 'John 3:16',
     'verse.version': 'King James Version',
     'lectures.latest': 'Latest reading',
+    'about.source': 'Source: Inventaire général du patrimoine culturel, Nouvelle-Aquitaine Region, file IA64002298 (C. Devos, 2014), based on the Mémorial des Pyrénées of 7 January 1868.',
     'about.patron': 'Discover Saint Alexander Nevsky, our patron saint →',
     'about.patron.href': 'alexander-nevsky.html',
     'events.firstvisit': 'First visit? What to know →',
