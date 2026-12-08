@@ -349,7 +349,7 @@ window.NEVSKY_SAINTS = {
   '11-23': [['Saint Amphiloque d’Iconium', 'Свт. Амфилохия Иконийского', 'St Amphilochius of Iconium']],
   '11-24': [['Sainte grande-martyre Catherine', 'Вмц. Екатерины', 'Great Martyr Catherine', 1], ['Saint grand-martyr Mercure', 'Вмч. Меркурия', 'Great Martyr Mercurius']],
   '11-25': [['Saints hiéromartyrs Clément de Rome et Pierre d’Alexandrie', 'Сщмчч. Климента, папы Римского, и Петра Александрийского', 'Hieromartyrs Clement of Rome and Peter of Alexandria']],
-  '11-26': [['Saint Alypios le Stylite', 'Прп. Алипия столпника', 'St Alypius the Stylite'], ['Saint Innocent d’Irkoutsk', 'Свт. Иннокентия Иркутского', 'St Innocent of Irkutsk']],
+  '11-26': [['Saint Alypios le Stylite', 'Прп. Алипия столпника', 'St Alypius the Stylite'], ['Saint Innocent d’Irkoutsk', 'Свт. Иннокентия Иркутского', 'St Innocent of Irkutsk'], ['Consécration de l’église de Saint-Georges à Kiev', 'Освящение церкви вмч. Георгия в Киеве', 'Consecration of the Church of St George in Kiev']],
   '11-27': [['Saint grand-martyr Jacques le Perse', 'Вмч. Иакова Персянина', 'Great Martyr James the Persian'], ['Icône de la Mère de Dieu « du Signe »', 'Иконы Божией Матери «Знамение»', 'Icon of the Mother of God “of the Sign”']],
   '11-28': [['Saint martyr Étienne le Jeune', 'Прмч. Стефана Нового', 'Martyr Stephen the New']],
   '11-29': [['Saint martyr Paramon', 'Мч. Парамона', 'Martyr Paramon']],

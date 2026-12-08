@@ -19,6 +19,24 @@ export const HOME_NEWS = 3;
 
 export const actualites = [
   {
+    date: '2026-12-09',
+    fr: {
+      title: '9 décembre : fête de saint Georges le Victorieux',
+      text: 'Le 9 décembre (26 novembre du calendrier julien), l’Église russe fête le saint grand-martyr Georges le Victorieux, en mémoire de la consécration de son église à Kiev par le prince Iaroslav le Sage, vers 1050. C’est la « Saint-Georges d’hiver ».\n\nOfficier de l’armée romaine, saint Georges a donné ses biens aux pauvres et confessé le Christ devant l’empereur Dioclétien, jusqu’au martyre en 303. Découvrez sa vie, son icône et sa place en Russie dans un nouvel article.',
+      link: { href: 'saint-georges.html', label: 'Lire l’article sur saint Georges →' },
+    },
+    ru: {
+      title: '9 декабря — память великомученика Георгия Победоносца',
+      text: '9 декабря (26 ноября по старому стилю) Русская Церковь празднует память святого великомученика Георгия Победоносца — освящение его храма в Киеве князем Ярославом Мудрым около 1050 года. Это осенний Юрьев день.\n\nВоин римской армии, святой Георгий раздал имение нищим и исповедал Христа перед императором Диоклетианом, приняв мученическую кончину в 303 году. О его житии, иконе и почитании на Руси — в новой статье.',
+      link: { href: 'georgij-pobedonosec.html', label: 'Читать о великомученике Георгии →' },
+    },
+    en: {
+      title: '9 December: feast of Saint George the Victorious',
+      text: 'On 9 December (26 November in the Julian calendar), the Russian Church celebrates the holy Great Martyr George the Victorious, in memory of the consecration of his church in Kiev by Prince Yaroslav the Wise around 1050. It is the “winter St George’s Day”.\n\nAn officer of the Roman army, Saint George gave his goods to the poor and confessed Christ before the Emperor Diocletian, unto martyrdom in 303. Discover his life, his icon and his place in Russia in a new article.',
+      link: { href: 'saint-george.html', label: 'Read about Saint George →' },
+    },
+  },
+  {
     date: '2026-11-26',
     fr: {
       title: 'Aujourd’hui, fête de saint Jean Chrysostome',
