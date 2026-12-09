@@ -17,6 +17,13 @@ export const HOME_COUNT = 6;
 
 export const lectures = [
   {
+    date: '2026-12-08',
+    image: 'images/lecture-saint-georges-1200.webp',
+    fr: { href: 'saint-georges.html', title: "Saint Georges le Victorieux", text: "Officier romain devenu grand-martyr, vainqueur du dragon sur les icônes, patron de Moscou. Fêté le 6 mai et le 9 décembre." },
+    ru: { href: 'georgij-pobedonosec.html', title: "Великомученик Георгий Победоносец", text: "Римский воин, ставший великомучеником, победитель змия на иконах, покровитель Москвы. Память 6 мая и 9 декабря." },
+    en: { href: 'saint-george.html', title: "Saint George the Victorious", text: "A Roman officer who became a Great Martyr, the dragon-slayer of the icons, patron of Moscow. Feasts on 6 May and 9 December." },
+  },
+  {
     date: '2026-11-26',
     image: 'images/lecture-saint-jean-chrysostome-1200.webp',
     fr: { href: 'saint-jean-chrysostome.html', title: "Saint Jean Chrysostome", text: "La « Bouche d’or » : prédicateur d’Antioche, archevêque de Constantinople, auteur de la Liturgie du dimanche. Fêté le 26 novembre." },

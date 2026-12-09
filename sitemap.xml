@@ -38,7 +38,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/novosti.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/news.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/actualites.html"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -48,7 +48,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/novosti.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/news.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/actualites.html"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -58,7 +58,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/novosti.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/news.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/actualites.html"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -278,7 +278,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/duhovnoe-chtenie.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/spiritual-reading.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/lectures-spirituelles.html"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -288,7 +288,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/duhovnoe-chtenie.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/spiritual-reading.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/lectures-spirituelles.html"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -298,7 +298,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/duhovnoe-chtenie.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/spiritual-reading.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/lectures-spirituelles.html"/>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -539,6 +539,36 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/alexander-nevsky.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/saint-alexandre-nevsky.html"/>
     <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nevsky.fr/saint-georges.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nevsky.fr/saint-georges.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/georgij-pobedonosec.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/saint-george.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/saint-georges.html"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nevsky.fr/georgij-pobedonosec.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nevsky.fr/saint-georges.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/georgij-pobedonosec.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/saint-george.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/saint-georges.html"/>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nevsky.fr/saint-george.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://nevsky.fr/saint-georges.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/georgij-pobedonosec.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/saint-george.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/saint-georges.html"/>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
