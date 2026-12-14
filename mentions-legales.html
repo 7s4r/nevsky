@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Mentions légales | Église Nevsky Pau</title>
   <meta name="description" content="Mentions légales du site nevsky.fr : éditeur, directeur de la publication, hébergeur, propriété intellectuelle et responsabilité." />
+  <meta name="robots" content="noindex, follow" />
   <link rel="canonical" href="https://nevsky.fr/mentions-legales.html" />
   <link rel="alternate" hreflang="fr" href="https://nevsky.fr/mentions-legales.html" />
   <link rel="alternate" hreflang="x-default" href="https://nevsky.fr/mentions-legales.html" />
@@ -87,32 +88,26 @@
           <dt>Dénomination</dt>
           <dd>Association culturelle orthodoxe russe Saint-Alexandre-Nevsky</dd>
           <dt>Forme juridique</dt>
-          <dd><mark class="todo">[À COMPLÉTER : association déclarée régie par la loi du 1<sup>er</sup> juillet 1901, ou association cultuelle (loi de 1905)]</mark></dd>
+          <dd>Association cultuelle, en application de l’article 19-1 de la loi du 9 décembre 1905 concernant la séparation des Églises et de l’État</dd>
           <dt>Siège social</dt>
-          <dd>18 rue Jean-Réveil, 64000 Pau, France <mark class="todo">[À CONFIRMER : adresse du siège social déclarée en préfecture]</mark></dd>
+          <dd>18 rue Jean-Réveil, 64000 Pau, France</dd>
           <dt>N° RNA</dt>
-          <dd><mark class="todo">[À COMPLÉTER : W64…]</mark></dd>
-          <dt>N° SIREN / SIRET</dt>
-          <dd><mark class="todo">[À COMPLÉTER s’il existe, sinon supprimer cette ligne]</mark></dd>
+          <dd>W643004423</dd>
           <dt>Téléphone</dt>
           <dd><a href="tel:+33559025846">+33 (0)5 59 02 58 46</a></dd>
           <dt>Courriel</dt>
-          <dd>contact@nevsky.fr</dd>
+          <dd><a class="js-email" href="#" rel="nofollow" data-user="contact" data-domain="nevsky.fr">contact [at] nevsky [dot] fr</a></dd>
         </dl>
 
         <h2>Directeur de la publication</h2>
-        <p><mark class="todo">[À COMPLÉTER : prénom et nom]</mark>, <mark class="todo">[À COMPLÉTER : qualité, par exemple président de l’association]</mark>.</p>
+        <p>Le président de l’association, en sa qualité de représentant légal.</p>
 
         <h2>Hébergeur</h2>
         <dl>
           <dt>Hébergeur</dt>
-          <dd>GitHub, Inc. (service GitHub Pages) <mark class="todo">[À CONFIRMER : hébergeur réel du site]</mark></dd>
+          <dd>GitHub, Inc.</dd>
           <dt>Adresse</dt>
           <dd>88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis</dd>
-          <dt>Téléphone</dt>
-          <dd><mark class="todo">[À COMPLÉTER : numéro de téléphone de l’hébergeur]</mark></dd>
-          <dt>Site</dt>
-          <dd><a href="https://pages.github.com/" rel="noopener">pages.github.com</a></dd>
         </dl>
 
         <h2>Propriété intellectuelle</h2>
@@ -125,7 +120,7 @@
         <p>Le site contient des liens vers des sites tiers (HelloAsso, Facebook, YouTube, OpenStreetMap…). L’association n’exerce aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu.</p>
 
         <h2>Signaler un contenu</h2>
-        <p>Pour signaler un contenu que vous estimez illicite ou exercer un droit de réponse, écrivez à contact@nevsky.fr en précisant la page concernée et la nature du contenu.</p>
+        <p>Pour signaler un contenu que vous estimez illicite ou exercer un droit de réponse, écrivez à <a class="js-email" href="#" rel="nofollow" data-user="contact" data-domain="nevsky.fr">contact [at] nevsky [dot] fr</a> en précisant la page concernée et la nature du contenu.</p>
 
         <h2>Données personnelles et cookies</h2>
         <p>Le traitement de vos données personnelles et l’usage des traceurs sont décrits dans notre <a href="politique-de-confidentialite.html">politique de confidentialité</a>.</p>
@@ -152,5 +147,13 @@
   </button>
 
   <script src="js/priere.js" defer></script>
+  <script>
+    // Adresse e-mail reconstituée au chargement, pour qu'elle ne figure pas en clair dans le code (robots)
+    document.querySelectorAll('.js-email').forEach(function (a) {
+      var m = a.getAttribute('data-user') + '@' + a.getAttribute('data-domain');
+      a.href = 'mailto:' + m;
+      a.textContent = m;
+    });
+  </script>
 </body>
 </html>

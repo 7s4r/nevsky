@@ -363,14 +363,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://nevsky.fr/mentions-legales.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://nevsky.fr/mentions-legales.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/mentions-legales.html"/>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://nevsky.fr/noel-orthodoxe.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://nevsky.fr/noel-orthodoxe.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/rozhdestvo-hristovo.html"/>
@@ -429,14 +421,6 @@
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://nevsky.fr/politique-de-confidentialite.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://nevsky.fr/politique-de-confidentialite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/politique-de-confidentialite.html"/>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nevsky.fr/premiere-visite.html</loc>
