@@ -92,3 +92,35 @@ l’en-tête de `index.html`). Les fichiers viennent des paquets npm `@fontsourc
 (licence SIL OFL 1.1, voir `fonts/OFL-*.txt`). Pour ajouter une graisse ou une
 langue, copier le fichier `.woff2` voulu depuis le paquet et ajouter la règle
 `@font-face` correspondante.
+
+## Hébergement (Vercel) et formulaires
+
+Le site est servi par Vercel tel quel (pas d’étape de construction : les
+fichiers du dépôt sont publiés directement). Chaque push sur `main` est mis en
+ligne ; chaque pull request reçoit une adresse de prévisualisation.
+
+Les formulaires sont traités par deux fonctions du dossier `api/`, exécutées à
+Paris (région `cdg1`, voir `vercel.json`) :
+
+- `api/contact.js` : envoie le message du formulaire de contact à la boîte
+  de la paroisse par le serveur SMTP d’OVH (réponse directe possible : l’adresse
+  du visiteur est en « Répondre à »).
+- `api/newsletter.js` : ajoute l’adresse à la liste Brevo, avec e-mail de
+  confirmation (double opt-in) si un modèle est configuré.
+
+Variables d’environnement à définir dans Vercel (Settings → Environment Variables) :
+
+| Variable | Rôle |
+| --- | --- |
+| `SMTP_USER` | boîte d’envoi, `contact@nevsky.fr` |
+| `SMTP_PASS` | mot de passe de cette boîte |
+| `SMTP_HOST` / `SMTP_PORT` | facultatif (`ssl0.ovh.net` / `465` par défaut) |
+| `CONTACT_TO` | facultatif, destinataire des messages (`SMTP_USER` par défaut) |
+| `BREVO_API_KEY` | clé API Brevo |
+| `BREVO_LIST_ID` | numéro de la liste des abonnés dans Brevo |
+| `BREVO_DOI_TEMPLATE_ID` | facultatif (recommandé) : modèle Brevo de double opt-in |
+| `BREVO_DOI_REDIRECT_URL` | facultatif, page affichée après confirmation (`https://nevsky.fr/`) |
+
+Après une modification d’une variable, redéployer pour qu’elle soit prise en compte.
+Les formulaires refusent les envois venant d’un autre site que nevsky.fr ou
+d’une adresse `*.vercel.app`, et ignorent les robots (case cachée `botcheck`).

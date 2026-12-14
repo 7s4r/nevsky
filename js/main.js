@@ -118,9 +118,10 @@ function displayFormResult(element, type, message) {
   element.style.display = '';
 }
 
-function sendFormData(form, url, resultElement) {
+function sendFormData(form, url, resultElement, successKey) {
   const formData = new FormData(form);
   const object = Object.fromEntries(formData);
+  object.lang = currentLang;
   const json = JSON.stringify(object);
 
   return fetch(url, {
@@ -131,12 +132,19 @@ function sendFormData(form, url, resultElement) {
     },
     body: json,
   })
-    .then((response) => {
-      if (response.status == 200) {
+    .then((response) =>
+      response
+        .json()
+        .catch(() => ({}))
+        .then((data) => ({ status: response.status, data }))
+    )
+    .then(({ status, data }) => {
+      if (status == 200) {
+        var key = successKey ? successKey(data) : 'contact.form.success';
         displayFormResult(
           resultElement,
           'success',
-          translations[currentLang]['contact.form.success'] ||
+          translations[currentLang][key] ||
             'Your message has been sent successfully.'
         );
       } else {
@@ -170,7 +178,7 @@ contactForm.addEventListener('submit', function (e) {
 
   sendFormData(
     contactForm,
-    'https://api.web3forms.com/submit',
+    '/api/contact',
     contactResult
   ).then(function () {
     contactForm.reset();
@@ -191,13 +199,16 @@ newsletterForm.addEventListener('submit', function (e) {
 
   sendFormData(
     newsletterForm,
-    'https://api.web3forms.com/submit',
-    newsletterResult
+    '/api/newsletter',
+    newsletterResult,
+    function (data) {
+      return data && data.confirm ? 'news.confirm' : 'news.success';
+    }
   ).then(function () {
     newsletterForm.reset();
     setTimeout(() => {
       newsletterResult.style.display = 'none';
-    }, 3000);
+    }, 10000);
   });
 });
 
