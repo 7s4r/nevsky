@@ -73,3 +73,22 @@ npx terser js/locales.js -o js/locales.min.js --compress --mangle
 npx terser js/calendar.js -o js/calendar.min.js --compress --mangle
 npx terser js/saints.js -o js/saints.min.js --compress --mangle
 ```
+
+## Pages légales
+
+`mentions-legales.html` (LCEN art. 6) et `politique-de-confidentialite.html`
+(RGPD) sont liées depuis le pied de page de toutes les pages. Elles sont en
+`noindex` (hors du sitemap) et l’adresse e-mail y est reconstituée en JavaScript
+pour ne pas figurer en clair dans le code. Toute nouvelle page doit reprendre
+ces deux liens dans son pied de page, et la politique de confidentialité doit
+être mise à jour si un service tiers (statistiques, vidéo, formulaire…) est ajouté.
+
+## Polices
+
+Les polices sont hébergées sur le site (dossier `fonts/`), sans appel à Google Fonts :
+Cormorant Garamond et Open Sans (déclarées en tête de `css/catechisme.css`) et
+Great Vibes, réduite aux lettres du logo « Nevsky / Невский » (déclarée dans
+l’en-tête de `index.html`). Les fichiers viennent des paquets npm `@fontsource/*`
+(licence SIL OFL 1.1, voir `fonts/OFL-*.txt`). Pour ajouter une graisse ou une
+langue, copier le fichier `.woff2` voulu depuis le paquet et ajouter la règle
+`@font-face` correspondante.

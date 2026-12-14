@@ -99,17 +99,12 @@
       type="image/webp"
     />
 
-    <!-- Fonts : seule « Great Vibes » est utilisée (logo « Nevsky / Невский »).
-         Sous-ensemble limité à ces lettres (paramètre text=) et chargement non bloquant. -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap&text=Nevsky%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9"
-      onload="this.onload=null;this.rel='stylesheet'"
-    />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap&text=Nevsky%D0%9D%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9" /></noscript>
+    <!-- Police : seule « Great Vibes » est utilisée (logo « Nevsky / Невский »).
+         Hébergée sur le site (fonts/), réduite à ces lettres. Licence SIL OFL 1.1 : fonts/OFL-great-vibes.txt -->
+    <style>
+      @font-face { font-family: 'Great Vibes'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/great-vibes-logo-latin.woff2') format('woff2'); unicode-range: U+0000-00FF; }
+      @font-face { font-family: 'Great Vibes'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/great-vibes-logo-cyrillic.woff2') format('woff2'); unicode-range: U+0400-045F; }
+    </style>
 
     <!-- Styles -->
     <link rel="stylesheet" href="./css/styles.min.css" />
@@ -1306,8 +1301,16 @@
                   S'inscrire
                 </button>
               </div>
-              <p class="mt-2 text-xs text-slate-500" data-i18n="news.legal">
-                Nous ne partagerons jamais votre e‑mail.
+              <p class="mt-2 text-xs text-slate-500">
+                <span data-i18n="news.legal"
+                  >Nous ne partagerons jamais votre e‑mail.</span
+                >
+                <a
+                  href="politique-de-confidentialite.html"
+                  class="underline hover:opacity-90"
+                  data-i18n="legal.privacyLink"
+                  >Vos données et vos droits</a
+                >
               </p>
               <div
                 class="mb-4"
@@ -1433,6 +1436,17 @@
               >
                 Envoyer
               </button>
+              <p class="text-xs text-slate-500">
+                <span data-i18n="contact.form.privacy"
+                  >Vos données servent uniquement à vous répondre.</span
+                >
+                <a
+                  href="politique-de-confidentialite.html"
+                  class="underline hover:opacity-90"
+                  data-i18n="legal.privacyLink"
+                  >Vos données et vos droits</a
+                >
+              </p>
             </form>
             <div class="mb-4" id="contactResult" class="font-semibold"></div>
           </div>
@@ -1584,6 +1598,21 @@
           <p class="text-sm text-slate-600">
             © <span id="year"></span> —
             <span data-i18n="footer.rights">Tous droits réservés.</span>
+          </p>
+          <p class="mt-2 text-sm text-slate-600">
+            <a
+              href="mentions-legales.html"
+              class="hover:opacity-90 underline"
+              data-i18n="footer.legal"
+              >Mentions légales</a
+            >
+            ·
+            <a
+              href="politique-de-confidentialite.html"
+              class="hover:opacity-90 underline"
+              data-i18n="footer.privacy"
+              >Confidentialité</a
+            >
           </p>
         </div>
       </div>
