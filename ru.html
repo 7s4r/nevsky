@@ -1179,11 +1179,6 @@
               method="POST"
               class="mt-6 md:mt-0 w-full md:max-w-lg"
             >
-              <input
-                type="hidden"
-                name="access_key"
-                value="2f13f552-cc3f-4ee8-b0fb-1020ddddaac1"
-              />
               <div class="flex gap-3">
                 <label for="email" class="sr-only">Adresse e‑mail</label>
                 <input
@@ -1201,6 +1196,15 @@
                   data-i18n="news.cta"
                 >Подписаться</button>
               </div>
+              <!-- Honeypot Spam Protection -->
+              <input
+                type="checkbox"
+                name="botcheck"
+                class="hidden"
+                style="display: none"
+                tabindex="-1"
+                autocomplete="off"
+              />
               <p class="mt-2 text-xs text-slate-500">
                 <span data-i18n="news.legal"
                   >Мы никогда не передаём ваш e‑mail третьим лицам.</span
@@ -1261,11 +1265,6 @@
             </dl>
 
             <form method="POST" id="contactForm" class="mt-8 grid gap-3">
-              <input
-                type="hidden"
-                name="access_key"
-                value="2f13f552-cc3f-4ee8-b0fb-1020ddddaac1"
-              />
               <div class="grid gap-3 sm:grid-cols-2">
                 <div>
                   <label
