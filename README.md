@@ -77,10 +77,9 @@ npx terser js/saints.js -o js/saints.min.js --compress --mangle
 ## Pages légales
 
 `mentions-legales.html` (LCEN art. 6) et `politique-de-confidentialite.html`
-(RGPD) sont liées depuis le pied de page de toutes les pages. Les informations
-à fournir par l’association (RNA, directeur de la publication, hébergeur,
-durées de conservation…) sont surlignées en jaune (`<mark class="todo">`) :
-les compléter puis retirer le surlignage. Toute nouvelle page doit reprendre
+(RGPD) sont liées depuis le pied de page de toutes les pages. Elles sont en
+`noindex` (hors du sitemap) et l’adresse e-mail y est reconstituée en JavaScript
+pour ne pas figurer en clair dans le code. Toute nouvelle page doit reprendre
 ces deux liens dans son pied de page, et la politique de confidentialité doit
 être mise à jour si un service tiers (statistiques, vidéo, formulaire…) est ajouté.
 
