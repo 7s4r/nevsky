@@ -140,7 +140,7 @@ footer .flex {
   min-width: 0;
 }
 
-/* Keep media rules local — do NOT apply globally to img/picture/iframe to avoid affecting hero image layout */
+/* Keep media rules local; do NOT apply globally to img/picture/iframe to avoid affecting hero image layout */
 /* If needed, target specific responsive containers with a class like .media-responsive in the future. */
 
 /* Full viewport height on mobile (accounts for dynamic browser bars) */
