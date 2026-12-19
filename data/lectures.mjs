@@ -83,7 +83,7 @@ export const lectures = [
     date: '2026-11-18',
     image: 'images/lecture-saint-alexandre-nevsky-1200.webp',
     fr: { href: 'saint-alexandre-nevsky.html', title: "Saint Alexandre Nevsky", text: "Prince de Novgorod, défenseur de la Russie, mort moine sous le nom d’Alexis : le patron de notre église." },
-    ru: { href: 'aleksandr-nevskij.html', title: "Святой Александр Невский", text: "Князь новгородский, защитник Руси, скончавшийся схимником Алексием, — покровитель нашего храма." },
+    ru: { href: 'aleksandr-nevskij.html', title: "Святой Александр Невский", text: "Князь новгородский, защитник Руси, скончавшийся схимником Алексием, - покровитель нашего храма." },
     en: { href: 'alexander-nevsky.html', title: "Saint Alexander Nevsky", text: "Prince of Novgorod, defender of Russia, who died a monk with the name Alexis: the patron of our church." },
   },
   {
@@ -97,14 +97,14 @@ export const lectures = [
     date: '2026-11-17',
     image: 'images/lecture-saint-silouane-athonite-1200.webp',
     fr: { href: 'saint-silouane-athonite.html', title: "Saint Silouane l’Athonite", text: "Un paysan russe devenu moine au mont Athos, témoin de l’amour de Dieu, de l’amour des ennemis et de la prière pour le monde entier." },
-    ru: { href: 'siluan-afonskij.html', title: "Преподобный Силуан Афонский", text: "Русский крестьянин, ставший монахом на Афоне, — свидетель Божией любви, любви к врагам и молитвы за весь мир." },
+    ru: { href: 'siluan-afonskij.html', title: "Преподобный Силуан Афонский", text: "Русский крестьянин, ставший монахом на Афоне, - свидетель Божией любви, любви к врагам и молитвы за весь мир." },
     en: { href: 'silouan-the-athonite.html', title: "Saint Silouan the Athonite", text: "A Russian peasant who became a monk on Mount Athos, witness of God’s love, of love for enemies and of prayer for the whole world." },
   },
   {
     date: '2026-11-17',
     image: 'images/lecture-philocalie-1200.webp',
     fr: { href: 'philocalie.html', title: "La Philocalie", text: "L’anthologie des Pères sur la vigilance, la garde du cœur et la prière de Jésus, le livre que le pèlerin portait dans son sac." },
-    ru: { href: 'dobrotolyubie.html', title: "Добротолюбие", text: "Собрание святоотеческих творений о трезвении, хранении сердца и Иисусовой молитве — книга, которую странник носил в своей сумке." },
+    ru: { href: 'dobrotolyubie.html', title: "Добротолюбие", text: "Собрание святоотеческих творений о трезвении, хранении сердца и Иисусовой молитве - книга, которую странник носил в своей сумке." },
     en: { href: 'philokalia.html', title: "The Philokalia", text: "The anthology of the Fathers on watchfulness, guarding the heart and the Jesus Prayer: the book the pilgrim carried in his bag." },
   },
   {
@@ -118,7 +118,7 @@ export const lectures = [
     date: '2026-11-17',
     image: 'images/lecture-priere-de-jesus-1200.webp',
     fr: { href: 'priere-de-jesus.html', title: "La Prière de Jésus", text: "Un pèlerin pauvre parcourt la Russie pour comprendre comment « prier sans cesse ». Son récit est la plus belle introduction à la prière du cœur." },
-    ru: { href: 'iisusova-molitva.html', title: "Иисусова молитва", text: "Бедный странник обходит Россию, чтобы понять, как «непрестанно молиться». Его рассказ — лучшее введение в сердечную молитву." },
+    ru: { href: 'iisusova-molitva.html', title: "Иисусова молитва", text: "Бедный странник обходит Россию, чтобы понять, как «непрестанно молиться». Его рассказ - лучшее введение в сердечную молитву." },
     en: { href: 'jesus-prayer.html', title: "The Jesus Prayer", text: "A poor pilgrim walks across Russia to understand how to “pray without ceasing”. His story is the finest introduction to the prayer of the heart." },
   },
   {
