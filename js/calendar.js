@@ -39,7 +39,7 @@
   const FIXED = [ // [mois julien, jour julien, rang, fr, ru, en]
     [1, 1, 'great', 'Circoncision du Seigneur · saint Basile le Grand', 'Обрезание Господне · свт. Василия Великого', 'Circumcision of the Lord · St Basil the Great'],
     [1, 2, 'saint', 'Saint Séraphin de Sarov', 'Прп. Серафима Саровского (преставление)', 'St Seraphim of Sarov'],
-    [1, 6, 'great12', 'Théophanie — Baptême du Seigneur', 'Крещение Господне (Богоявление)', 'Theophany — Baptism of the Lord'],
+    [1, 6, 'great12', 'Théophanie, Baptême du Seigneur', 'Крещение Господне (Богоявление)', 'Theophany, Baptism of the Lord'],
     [2, 2, 'great12', 'Présentation du Seigneur au Temple', 'Сретение Господне', 'Meeting of the Lord in the Temple'],
     [3, 25, 'great12', 'Annonciation', 'Благовещение Пресвятой Богородицы', 'Annunciation'],
     [6, 24, 'great', 'Nativité de saint Jean-Baptiste', 'Рождество Иоанна Предтечи', 'Nativity of St John the Baptist'],
@@ -57,7 +57,7 @@
     [10, 19, 'saint', 'Saint Jean de Cronstadt (canonisation)', 'Св. прав. Иоанна Кронштадтского (прославление)', 'St John of Kronstadt (glorification)'],
     [11, 8, 'saint', 'Synaxe de l’archistratège Michel et des puissances célestes', 'Собор Архистратига Михаила и прочих Небесных сил бесплотных', 'Synaxis of the Archistrategos Michael and the Bodiless Powers'],
     [11, 21, 'great12', 'Entrée de la Mère de Dieu au Temple', 'Введение во храм Пресвятой Богородицы', 'Entry of the Theotokos into the Temple'],
-    [11, 23, 'parish', 'Saint Alexandre Nevsky — fête patronale', 'Блгв. вел. кн. Александра Невского — престольный праздник', 'St Alexander Nevsky — patronal feast'],
+    [11, 23, 'parish', 'Saint Alexandre Nevsky, fête patronale', 'Блгв. вел. кн. Александра Невского — престольный праздник', 'St Alexander Nevsky, patronal feast'],
     [12, 6, 'saint', 'Saint Nicolas le Thaumaturge', 'Свт. Николая Чудотворца', 'St Nicholas the Wonderworker'],
     [12, 20, 'saint', 'Saint Jean de Cronstadt', 'Св. прав. Иоанна Кронштадтского', 'St John of Kronstadt'],
     [12, 25, 'great12', 'Nativité du Christ', 'Рождество Христово', 'Nativity of Christ'],
@@ -68,7 +68,7 @@
     [-57, 'departed', 'Samedi des défunts (avant le Carnaval)', 'Вселенская родительская (мясопустная) суббота', 'Meatfare Saturday of the departed'],
     [-56, 'lent', 'Dimanche du Jugement dernier', 'Неделя о Страшном суде (мясопустная)', 'Sunday of the Last Judgement'],
     [-49, 'lent', 'Dimanche du Pardon', 'Прощеное воскресенье', 'Forgiveness Sunday'],
-    [-48, 'lent', 'Lundi pur — début du Grand Carême', 'Чистый понедельник — начало Великого поста', 'Clean Monday — beginning of Great Lent'],
+    [-48, 'lent', 'Lundi pur, début du Grand Carême', 'Чистый понедельник — начало Великого поста', 'Clean Monday, beginning of Great Lent'],
     [-42, 'lent', 'Dimanche de l’Orthodoxie', 'Торжество Православия', 'Sunday of Orthodoxy'],
     [-36, 'departed', 'Samedi des défunts', 'Родительская суббота', 'Saturday of the departed'],
     [-35, 'lent', 'Saint Grégoire Palamas', 'Свт. Григория Паламы', 'St Gregory Palamas'],
@@ -82,13 +82,13 @@
     [-3, 'lent', 'Jeudi saint', 'Великий четверг', 'Holy Thursday'],
     [-2, 'lent', 'Vendredi saint', 'Великая пятница', 'Holy Friday'],
     [-1, 'lent', 'Samedi saint', 'Великая суббота', 'Holy Saturday'],
-    [0, 'pascha', 'PÂQUES — Résurrection du Christ', 'ПАСХА — Светлое Христово Воскресение', 'PASCHA — Resurrection of Christ'],
+    [0, 'pascha', 'PÂQUES, Résurrection du Christ', 'ПАСХА — Светлое Христово Воскресение', 'PASCHA, Resurrection of Christ'],
     [7, 'saint', 'Dimanche de Thomas', 'Антипасха (Фомина неделя)', 'Thomas Sunday'],
-    [9, 'departed', 'Radonitsa — mémoire des défunts', 'Радоница', 'Radonitsa — commemoration of the departed'],
+    [9, 'departed', 'Radonitsa, mémoire des défunts', 'Радоница', 'Radonitsa, commemoration of the departed'],
     [24, 'saint', 'Mi-Pentecôte', 'Преполовение Пятидесятницы', 'Mid-Pentecost'],
     [39, 'great12', 'Ascension du Seigneur', 'Вознесение Господне', 'Ascension of the Lord'],
     [48, 'departed', 'Samedi des défunts (de la Trinité)', 'Троицкая родительская суббота', 'Trinity Saturday of the departed'],
-    [49, 'great12', 'Pentecôte — Sainte Trinité', 'День Святой Троицы (Пятидесятница)', 'Pentecost — Holy Trinity'],
+    [49, 'great12', 'Pentecôte, Sainte Trinité', 'День Святой Троицы (Пятидесятница)', 'Pentecost, Holy Trinity'],
     [50, 'saint', 'Lundi du Saint-Esprit', 'День Святого Духа', 'Monday of the Holy Spirit'],
     [56, 'saint', 'Dimanche de tous les saints', 'Неделя всех святых', 'Sunday of All Saints'],
     [63, 'saint', 'Tous les saints de Russie', 'Всех святых, в земле Российской просиявших', 'All Saints of Russia'],
@@ -213,7 +213,7 @@
     const v = verseFor(date);
     if (v) h += `<figure class="mt-3 border-l-2 border-[#d4af37] pl-3"><blockquote class="font-serif text-base italic text-slate-700">${esc(L.quotes[0] + v[0] + L.quotes[1])}</blockquote><figcaption class="mt-1 text-xs text-slate-500">${esc(v[1])}</figcaption></figure>`;
     h += `<p class="mt-3 text-sm font-semibold text-slate-900">${esc(L.offices)}</p>`;
-    h += off.length ? '<ul class="mt-1 space-y-1 text-sm text-slate-700">' + off.map((o) => `<li><span class="font-semibold">${esc(o.time)}</span> ${esc(o.name)}${o.note ? ' — ' + esc(o.note) : ''}</li>`).join('') + '</ul>' : `<p class="mt-1 text-sm text-slate-500">${esc(L.noOffice)}</p>`;
+    h += off.length ? '<ul class="mt-1 space-y-1 text-sm text-slate-700">' + off.map((o) => `<li><span class="font-semibold">${esc(o.time)}</span> ${esc(o.name)}${o.note ? ', ' + esc(o.note) : ''}</li>`).join('') + '</ul>' : `<p class="mt-1 text-sm text-slate-500">${esc(L.noOffice)}</p>`;
     return h;
   }
 
@@ -243,7 +243,7 @@
       if (sel) cls.push('outline outline-2 outline-offset-1 outline-[#d4af37]');
       cls.push('hover:bg-slate-50');
       const dots = (great ? '<span class="h-1.5 w-1.5 rounded-full bg-[#d4af37]"></span>' : '') + (saint ? '<span class="h-1.5 w-1.5 rounded-full bg-[#1B3B6F]"></span>' : '') + (off.length ? '<span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>' : '');
-      const label = fmtDate(date, lang) + (info.feasts.some((f) => f.rank !== 'memory') ? ' — ' + info.feasts.filter((f) => f.rank !== 'memory').map((f) => f.name).join(', ') : '') + (info.fast ? ' — ' + info.fast.name : '');
+      const label = fmtDate(date, lang) + (info.feasts.some((f) => f.rank !== 'memory') ? '. ' + info.feasts.filter((f) => f.rank !== 'memory').map((f) => f.name).join(', ') : '') + (info.fast ? '. ' + info.fast.name : '');
       html += `<button type="button" class="${cls.join(' ')}" data-date="${key(date)}" aria-label="${esc(label)}" aria-pressed="${sel ? 'true' : 'false'}">${d}<span class="absolute inset-x-0 bottom-1 flex justify-center gap-0.5">${dots}</span></button>`;
     }
     grid.innerHTML = html;
@@ -281,7 +281,7 @@
       const items = [];
       for (let i = 0; i < 120 && items.length < 5; i++) { const d = addDays(start, i); officesOn(d, lang).forEach((o) => items.push({ d, o })); }
       officesBox.innerHTML = `<h3 class="text-lg font-semibold text-slate-900">${esc(L.upcomingOffices)}</h3>`
-        + (items.length ? '<ul class="mt-3 divide-y divide-slate-100">' + items.slice(0, 5).map(({ d, o }) => `<li class="flex items-baseline justify-between gap-4 py-2"><span class="text-slate-700">${esc(o.name)}${o.note ? ' — ' + esc(o.note) : ''}</span><span class="flex-none text-sm text-slate-500">${esc(fmtDate(d, lang, { weekday: 'short', day: 'numeric', month: 'short' }))} · ${esc(o.time)}</span></li>`).join('') + '</ul>'
+        + (items.length ? '<ul class="mt-3 divide-y divide-slate-100">' + items.slice(0, 5).map(({ d, o }) => `<li class="flex items-baseline justify-between gap-4 py-2"><span class="text-slate-700">${esc(o.name)}${o.note ? ', ' + esc(o.note) : ''}</span><span class="flex-none text-sm text-slate-500">${esc(fmtDate(d, lang, { weekday: 'short', day: 'numeric', month: 'short' }))} · ${esc(o.time)}</span></li>`).join('') + '</ul>'
           : `<p class="mt-2 text-sm text-slate-600">${esc(L.noOffices)}</p>`);
     }
   }

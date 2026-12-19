@@ -1,4 +1,4 @@
-/* Prière de Jésus — accordéons, sommaire actif, retour en haut (pages FR / RU / EN) */
+/* Prière de Jésus : accordéons, sommaire actif, retour en haut (pages FR / RU / EN) */
 (() => {
   'use strict';
   const $ = (s, r = document) => r.querySelector(s);

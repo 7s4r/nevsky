@@ -1,5 +1,5 @@
 /* ==========================================================
-   Catéchèse orthodoxe — logique de l'application (vanilla JS)
+   Catéchèse orthodoxe : logique de l'application (vanilla JS)
    Modules : onglets · accordéons · modales · recherche globale ·
              filtres FAQ · navigation par ancres · retour en haut
    ========================================================== */
@@ -38,7 +38,7 @@
       results: (n, q, where) => `<strong>${n} résultat${frS(n)}</strong> pour « ${q} » ${where}`,
       inAll: 'dans toutes les rubriques',
       inOne: (label) => `dans la rubrique ${label}`,
-      more: (n) => `Les ${n} plus pertinents sont affichés — précisez votre recherche pour affiner.`,
+      more: (n) => `Les ${n} plus pertinents sont affichés. Précisez votre recherche pour affiner.`,
       none: (q) => `Aucun résultat pour « ${q} ». Essayez « Trinité », « icône », « confession »…`,
       shown: (n) => `${n} question${frS(n)} affichée${frS(n)}`,
       sections: { fondements: 'I · Les Fondements de la Foi', credo: 'II · Le Symbole de la Foi', cles: 'III · Les Sept Clés de la Vie Spirituelle', questions: 'IV · Questions & Réponses' },
@@ -51,7 +51,7 @@
       results: (n, q, where) => `<strong>${n} result${n > 1 ? 's' : ''}</strong> for “${q}” ${where}`,
       inAll: 'across all sections',
       inOne: (label) => `in section ${label}`,
-      more: (n) => `Showing the ${n} most relevant — refine your search to narrow it down.`,
+      more: (n) => `Showing the ${n} most relevant. Refine your search to narrow it down.`,
       none: (q) => `No results for “${q}”. Try “Trinity”, “icon”, “confession”…`,
       shown: (n) => `${n} question${n > 1 ? 's' : ''} shown`,
       sections: { fondements: 'I · Foundations of the Faith', credo: 'II · The Symbol of Faith', cles: 'III · Seven Keys to the Spiritual Life', questions: 'IV · Questions & Answers' },
@@ -157,7 +157,7 @@
   });
 
   /* ---------------------------------------------------------
-     2. ACCORDÉONS (Credo + FAQ) — animation CSS grid 0fr→1fr
+     2. ACCORDÉONS (Credo + FAQ) : animation CSS grid 0fr→1fr
      --------------------------------------------------------- */
   function setAcc(item, open) {
     item.classList.toggle('open', open);
@@ -266,7 +266,7 @@
   });
 
   /* ---------------------------------------------------------
-     5. RECHERCHE GLOBALE — index construit à partir du DOM
+     5. RECHERCHE GLOBALE : index construit à partir du DOM
      --------------------------------------------------------- */
   const index = $$('[data-search]').map((el) => {
     // Copie du contenu avec un espace après chaque bloc, pour éviter les mots collés dans les extraits
@@ -393,7 +393,7 @@
   }
 
   /* ---------------------------------------------------------
-     6. QUESTIONS & RÉPONSES — un seul champ et une seule rangée de filtres
+     6. QUESTIONS & RÉPONSES : un seul champ et une seule rangée de filtres
         pour les questions pratiques (#faq-list) et le catéchisme (#cat-list).
         État : { scope: 'all' | 'faq' | 'cat', cat (catégorie pratique), chap (chapitre du Credo) }
      --------------------------------------------------------- */

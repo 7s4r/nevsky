@@ -1,6 +1,6 @@
 /*
  * ============================================================
- *  HORAIRES DES OFFICES — fichier à mettre à jour par la paroisse
+ *  HORAIRES DES OFFICES : fichier à mettre à jour par la paroisse
  * ============================================================
  *
  *  Ce fichier est le SEUL à modifier pour annoncer les offices.
@@ -12,7 +12,7 @@
  *  Comment faire (sur GitHub : ouvrir ce fichier, cliquer sur le crayon,
  *  modifier, puis « Commit changes ») :
  *
- *  1) OFFICES RÉGULIERS — chaque semaine, le même jour, à la même heure.
+ *  1) OFFICES RÉGULIERS : chaque semaine, le même jour, à la même heure.
  *     day : 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'
  *     time : heure de début, au format 'HH:MM'
  *     duration : durée en minutes (facultatif, 120 par défaut)
@@ -25,7 +25,7 @@
  *       { day: 'dimanche', time: '10:00', duration: 150,
  *         fr: 'Divine Liturgie', ru: 'Божественная литургия', en: 'Divine Liturgy' },
  *
- *  2) OFFICES PONCTUELS — une date précise (fêtes, offices exceptionnels).
+ *  2) OFFICES PONCTUELS : une date précise (fêtes, offices exceptionnels).
  *     date : 'AAAA-MM-JJ'
  *     note : précision facultative, dans chaque langue (noteFr, noteRu, noteEn)
  *
@@ -33,7 +33,7 @@
  *       { date: '2027-01-06', time: '23:00', duration: 180,
  *         fr: 'Vigile de la Nativité', ru: 'Рождественское всенощное бдение', en: 'Nativity Vigil' },
  *
- *  3) ANNULATIONS — dates où les offices réguliers n'ont pas lieu.
+ *  3) ANNULATIONS : dates où les offices réguliers n'ont pas lieu.
  *       cancelled: ['2026-12-27'],
  *
  *  Attention aux virgules entre les lignes et aux apostrophes :
