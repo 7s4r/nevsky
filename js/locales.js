@@ -103,9 +103,8 @@ window.locales = {
     'events.item3.desc':
       'Découverte de la foi orthodoxe, questions & réponses.',
     'events.help': 'Cliquez sur une date pour voir les fêtes, le jeûne et les offices.',
-    'events.notice.title': 'L’église rouvre le dimanche 6 décembre',
     'events.notice.text':
-      'Première Divine Liturgie à 10h30, en la fête de saint Alexandre Nevsky, patron de notre église. Tous sont les bienvenus ! Inscrivez-vous à la newsletter pour connaître les prochains offices.',
+      'Inscrivez-vous à la newsletter pour connaître les prochains offices.',
     'don.title': 'Soutenir notre église',
     'don.desc':
       'Votre don fait vivre la paroisse : il nous aide à entretenir et à préserver ce lieu de prière, et à financer les travaux de l’église.',
@@ -246,9 +245,8 @@ window.locales = {
     'events.item3.time': 'Воскресенье 31 августа · 12:15–13:15',
     'events.item3.desc': 'Знакомство с православной верой. Вопросы и ответы.',
     'events.help': 'Нажмите на дату, чтобы увидеть праздники, пост и богослужения.',
-    'events.notice.title': 'Храм открывается в воскресенье 6 декабря',
     'events.notice.text':
-      'Первая Божественная литургия в 10:30, в день памяти святого благоверного князя Александра Невского, небесного покровителя нашего храма. Добро пожаловать! Подпишитесь на рассылку, чтобы узнавать о ближайших богослужениях.',
+      'Подпишитесь на рассылку, чтобы узнавать о ближайших богослужениях.',
     'don.title': 'Поддержите наш храм',
     'don.desc':
       'Ваше пожертвование поддерживает жизнь прихода: оно помогает содержать и сохранять дом молитвы и финансировать ремонтные работы в храме.',
@@ -389,9 +387,8 @@ window.locales = {
     'events.item3.desc':
       'Introduction to the Orthodox faith, questions & answers.',
     'events.help': 'Click on a date to see feasts, fasting and services.',
-    'events.notice.title': 'The church reopens on Sunday 6 December',
     'events.notice.text':
-      'First Divine Liturgy at 10:30, on the feast of St Alexander Nevsky, patron saint of our church. All are welcome! Subscribe to the newsletter to hear about upcoming services.',
+      'Subscribe to the newsletter to hear about upcoming services.',
     'don.title': 'Support Our Church',
     'don.desc':
       'Your donation keeps the parish alive: it helps us maintain and preserve this place of prayer and fund the works on the church.',
