@@ -126,7 +126,6 @@ for (let m = 1; m <= 12; m++) {
       let text = clean(verses.map((v) => v.text).join(' '));
       // Titre du psaume compté dans le verset 1 (« Cantique de David. … »)
       if (book[0] === 19) text = text.replace(/^(?:(?:Cantique|Psaume|Au chef des chantres|Au maître de chant|Prière|Hymne|Maskil|Miktam|De David|D’Asaph|Des fils de Coré|De Salomon|Louange)[^.]*\.\s+)+/, '');
-      if (lang === 'ru') text = text.replace(/ - /g, ' — ');
       // Citation coupée au milieu d'une phrase : finir par des points de suspension
       text = text.replace(/[\s,;:\u202f-]+$/, '').replace(/([^.!?…»”"])$/, '$1…');
       // Crampon : citation extraite d'un discours, guillemets à équilibrer
