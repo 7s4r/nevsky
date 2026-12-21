@@ -2,7 +2,7 @@ window.locales = {
   fr: {
     'meta.title': 'Église orthodoxe russe Saint-Alexandre-Nevsky à Pau',
     'meta.description':
-      'Église orthodoxe russe consacrée en 1867 et dédiée à saint Alexandre Nevsky, l’une des plus anciennes églises orthodoxes de France. Une paroisse qui rassemble des fidèles de nombreux pays, un lieu de prière et d’accueil ouvert à tous, croyants comme simples curieux.',
+      'Église orthodoxe russe Saint-Alexandre-Nevsky de Pau, consacrée en 1867 : histoire, offices en slavon et en français, sacrements et vie paroissiale.',
     'brand.name': 'Nevsky',
     'nav.home': 'Accueil',
     'nav.about': 'Histoire',
@@ -13,12 +13,19 @@ window.locales = {
     'nav.donate': 'Dons',
     'nav.contact': 'Contact',
     'nav.cta': 'Faire un don',
-    'hero.title': 'Lumière et paix au cœur du Béarn',
+    'hero.tagline': 'Lumière et paix au cœur du Béarn',
+    'hero.title': 'Église orthodoxe russe Saint-Alexandre-Nevsky à Pau',
+    'img.logo': 'Logo de l’église orthodoxe russe Saint-Alexandre-Nevsky',
+    'img.hero': 'Façade de l’église orthodoxe russe Saint-Alexandre-Nevsky à Pau',
+    'img.interior': 'Nef et iconostase de l’église Saint-Alexandre-Nevsky de Pau',
+    'img.candles': 'Cierges allumés devant le crucifix de l’église',
+    'img.liturgy': 'Le prêtre élève l’Évangile devant l’iconostase pendant la Divine Liturgie',
+    'img.christmas': 'Étoile de Noël et cierges devant l’iconostase à la Nativité',
     'hero.desc':
       'Venez vivre la beauté de la liturgie orthodoxe dans notre église Saint-Alexandre-Nevsky à Pau. Un lieu de prière, de rencontre et de partage de la foi, la tradition byzantine et l’amitié chrétienne.',
     'hero.cta1': 'Prochains offices',
     'hero.cta2': "Soutenir l'église",
-    'about.title': 'Histoire de notre église',
+    'about.title': 'Histoire de l’église Saint-Alexandre-Nevsky',
     'about.p1':
       'Au milieu du XIXᵉ siècle, une importante communauté russe s’installe à Pau, séduite par la réputation curative du climat béarnais. Une souscription de 65 000 francs est levée auprès des aristocrates russes du Béarn : le prince Doundoukoff-Korsakoff, le comte Mouravieff-Amoursky, le général Timacheff, Basile Narychkine, Théodore Rioumine… soit une soixantaine de familles au total. Le hiéromoine Nestor (Sass), nommé à Pau en novembre 1866, est le premier recteur de la paroisse ; le père Hérodion le sera de 1874 à 1895. L’église Saint‑Alexandre‑Nevsky est inaugurée le 28 décembre 1867 (16 décembre selon le calendrier julien). Elle est aujourd’hui considérée comme la troisième plus ancienne église orthodoxe russe de France, après celles de Nice (1860) et de Paris (1861). Elle est dédiée à saint Alexandre Nevsky, prince de Novgorod et vainqueur de la bataille de la Neva (1240), et témoigne depuis plus de 150 ans des liens profonds entre le Béarn et la Russie.',
     'about.p2':
@@ -33,7 +40,7 @@ window.locales = {
     'about.cards.comm.title': 'Communauté',
     'about.cards.comm.text': 'Notre paroisse rassemble des fidèles de nombreux pays et de toutes origines, unis par la même foi. Après la Liturgie, on se retrouve autour d’un repas pour discuter. Croyants ou simples curieux, vous êtes les bienvenus.',
     'about.cards.comm.link': 'Recevoir les nouvelles de la paroisse →',
-    'services.title': 'Services proposés',
+    'services.title': 'Sacrements et accompagnement pastoral',
     'services.desc':
       'Accompagnement spirituel et sacrements dans la tradition orthodoxe.',
     'services.items.bapt.title': 'Baptême',
@@ -87,7 +94,7 @@ window.locales = {
     'about.patron.href': 'saint-alexandre-nevsky.html',
     'events.firstvisit': 'Première visite ? Ce qu’il faut savoir →',
     'events.firstvisit.href': 'premiere-visite.html',
-    'events.title': 'Événements à venir & calendrier des offices',
+    'events.title': 'Calendrier des offices et fêtes de l’Église',
     'events.desc':
       'Voici les prochains événements de la paroisse. Vous pouvez ajouter les dates à votre agenda.',
     'events.add': 'Ajouter au calendrier',
@@ -143,10 +150,9 @@ window.locales = {
     'footer.socials': 'Réseaux sociaux',
   },
   ru: {
-    'meta.title':
-      'Русская Православная Церковь Святого Александра Невского в По',
+    'meta.title': 'Русский православный храм святого Александра Невского в По',
     'meta.description':
-      'Русский православный храм, освящённый в 1867 году во имя святого Александра Невского, - один из старейших православных храмов Франции. Приход объединяет верующих из многих стран: это место молитвы и встречи, открытое для всех - и для верующих, и для просто интересующихся.',
+      'Русский православный храм святого Александра Невского в По, освящённый в 1867 году: история храма, богослужения, таинства и жизнь прихода.',
     'brand.name': 'Невский',
     'nav.home': 'Главная',
     'nav.about': 'История',
@@ -157,12 +163,19 @@ window.locales = {
     'nav.donate': 'Пожертвования',
     'nav.contact': 'Контакты',
     'nav.cta': 'Сделать пожертвование',
-    'hero.title': 'Свет и мир в сердце Беарна',
+    'hero.tagline': 'Свет и мир в сердце Беарна',
+    'hero.title': 'Русский православный храм святого Александра Невского в По',
+    'img.logo': 'Логотип русского православного храма святого Александра Невского',
+    'img.hero': 'Фасад русского православного храма святого Александра Невского в По',
+    'img.interior': 'Интерьер и иконостас храма святого Александра Невского в По',
+    'img.candles': 'Зажжённые свечи перед распятием в храме',
+    'img.liturgy': 'Священник возносит Евангелие перед иконостасом во время Божественной литургии',
+    'img.christmas': 'Рождественская звезда и свечи перед иконостасом',
     'hero.desc':
       'Приходите насладиться красотой православной литургии в нашем храме Святого Александра Невского в По. Это место молитвы, встреч и обмена верой, византийскими традициями и христианской дружбой.',
     'hero.cta1': 'Ближайшие богослужения',
     'hero.cta2': 'Поддержать храм',
-    'about.title': 'Наш приход',
+    'about.title': 'История храма святого Александра Невского',
     'about.p1':
       'В середине XIX века в По поселилась большая русская община, которую привлекла слава целебного беарнского климата. Среди русской аристократии Беарна была собрана подписка в 65 000 франков: князь Дондуков-Корсаков, граф Муравьёв-Амурский, генерал Тимашев, Василий Нарышкин, Фёдор Рюмин… - всего около шестидесяти семей. Первым настоятелем стал иеромонах Нестор (Засс), назначенный в По в ноябре 1866 года; отец Иродион возглавлял приход с 1874 по 1895 год. Храм святого Александра Невского был освящён 16 (28) декабря 1867 года. Сегодня он считается третьим по древности русским православным храмом во Франции после храмов в Ницце (1860) и Париже (1861). Храм посвящён святому Александру Невскому, князю новгородскому и победителю в Невской битве (1240), и уже более 150 лет свидетельствует о глубоких связях между Беарном и Россией.',
     'about.p2':
@@ -177,7 +190,7 @@ window.locales = {
     'about.cards.comm.title': 'Община',
     'about.cards.comm.text': 'Наш приход объединяет верующих из многих стран и самого разного происхождения, связанных единой верой. После литургии мы собираемся за общей трапезой, чтобы пообщаться. Верующим и просто интересующимся - добро пожаловать!',
     'about.cards.comm.link': 'Подписаться на новости прихода →',
-    'services.title': 'Наши служения',
+    'services.title': 'Таинства и пастырское окормление',
     'services.desc':
       'Духовное сопровождение и таинства в православной традиции.',
     'services.items.bapt.title': 'Крещение',
@@ -230,7 +243,7 @@ window.locales = {
     'about.patron.href': 'aleksandr-nevskij.html',
     'events.firstvisit': 'Впервые в храме? Что полезно знать →',
     'events.firstvisit.href': 'pervoe-poseshchenie.html',
-    'events.title': 'Ближайшие события и календарь служб',
+    'events.title': 'Календарь богослужений и церковных праздников',
     'events.desc':
       'Здесь вы найдёте ближайшие события прихода. Добавляйте даты в свой календарь.',
     'events.add': 'Добавить в календарь',
@@ -286,7 +299,7 @@ window.locales = {
   en: {
     'meta.title': 'Russian Orthodox Church of Saint Alexander Nevsky in Pau',
     'meta.description':
-      'Russian Orthodox church consecrated in 1867 and dedicated to St Alexander Nevsky, one of the oldest Orthodox churches in France. A parish bringing together faithful from many countries, a place of prayer and welcome open to all, believers and the simply curious alike.',
+      'Discover Saint Alexander Nevsky Church in Pau, founded in 1867. Explore its Russian Orthodox heritage, liturgy and parish life.',
     'brand.name': 'Nevsky',
     'nav.home': 'Home',
     'nav.about': 'History',
@@ -297,12 +310,19 @@ window.locales = {
     'nav.donate': 'Donate',
     'nav.contact': 'Contact',
     'nav.cta': 'Make a Donation',
-    'hero.title': 'Light and Peace in the Heart of Béarn',
+    'hero.tagline': 'Light and Peace in the Heart of Béarn',
+    'hero.title': 'Russian Orthodox Church of Saint Alexander Nevsky in Pau',
+    'img.logo': 'Logo of Saint Alexander Nevsky Russian Orthodox Church',
+    'img.hero': 'Façade of Saint Alexander Nevsky Russian Orthodox Church in Pau',
+    'img.interior': 'Nave and iconostasis of Saint Alexander Nevsky Church in Pau',
+    'img.candles': 'Lit candles before the crucifix in the church',
+    'img.liturgy': 'The priest raises the Gospel book before the iconostasis during the Divine Liturgy',
+    'img.christmas': 'Christmas star and candles before the iconostasis at the Nativity',
     'hero.desc':
       'Join us for the beauty of Orthodox liturgy at our Saint Alexander Nevsky Church in Pau. A place of prayer, fellowship, and sharing faith, Byzantine traditions, and Christian friendship.',
     'hero.cta1': 'Upcoming Services',
     'hero.cta2': 'Support the Church',
-    'about.title': 'Our Parish',
+    'about.title': 'History of Saint Alexander Nevsky Church',
     'about.p1':
       'In the mid-19th century, a large Russian community settled in Pau, drawn by the healing reputation of the Béarn climate. A subscription of 65,000 francs was raised among the Russian aristocracy of Béarn: Prince Dondukov-Korsakov, Count Muravyov-Amursky, General Timashev, Vasily Naryshkin, Fyodor Ryumin… some sixty families in all. Hieromonk Nestor (Sass), appointed to Pau in November 1866, was the parish’s first rector; Father Herodion would serve from 1874 to 1895. The Church of Saint Alexander Nevsky was inaugurated on 28 December 1867 (16 December in the Julian calendar). Today it is considered the third oldest Russian Orthodox church in France, after those of Nice (1860) and Paris (1861). It is dedicated to Saint Alexander Nevsky, prince of Novgorod and victor of the Battle of the Neva (1240), and for more than 150 years it has borne witness to the deep ties between Béarn and Russia.',
     'about.p2':
@@ -317,7 +337,7 @@ window.locales = {
     'about.cards.comm.title': 'Community',
     'about.cards.comm.text': 'Our parish brings together faithful from many countries and all walks of life, united by the same faith. After the Liturgy, we gather around a shared meal to talk. Believers and the simply curious are all welcome.',
     'about.cards.comm.link': 'Get the parish news →',
-    'services.title': 'Our Services',
+    'services.title': 'Sacraments and Pastoral Services',
     'services.desc':
       'Spiritual guidance and sacraments in the Orthodox tradition.',
     'services.items.bapt.title': 'Baptism',
@@ -371,7 +391,7 @@ window.locales = {
     'about.patron.href': 'alexander-nevsky.html',
     'events.firstvisit': 'First visit? What to know →',
     'events.firstvisit.href': 'first-visit.html',
-    'events.title': 'Upcoming Events & Service Calendar',
+    'events.title': 'Service Calendar and Church Feasts',
     'events.desc':
       'Here are the upcoming events of the parish. You can add the dates to your calendar.',
     'events.add': 'Add to Calendar',
