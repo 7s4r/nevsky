@@ -51,9 +51,9 @@
 @font-face { font-family: 'Open Sans'; font-style: italic; font-display: swap; font-weight: 400; src: url('../fonts/open-sans-latin-ext-400-italic.woff2') format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
 @font-face { font-family: 'Open Sans'; font-style: italic; font-display: swap; font-weight: 400; src: url('../fonts/open-sans-latin-400-italic.woff2') format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 
-/* Catéchisme orthodoxe — styles communs aux pages FR / RU / EN */
+/* Catéchisme orthodoxe : styles communs aux pages FR / RU / EN */
 /* ==========================================================
-   1. CHARTE GRAPHIQUE (style nevsky.fr) — variables globales
+   1. CHARTE GRAPHIQUE (style nevsky.fr) : variables globales
    ========================================================== */
 :root {
   /* Bleu coupole */
@@ -275,7 +275,7 @@ mark { background: var(--gold-100); color: inherit; padding: 0 2px; border-radiu
 .link-btn:hover { text-decoration-color: var(--gold-600); }
 
 /* ==========================================================
-   6. RUBRIQUE 1 — FONDEMENTS (articles éditoriaux)
+   6. RUBRIQUE 1 : FONDEMENTS (articles éditoriaux)
    ========================================================== */
 .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-bottom: 14px; }
 .pillar { text-decoration: none; color: inherit; display: block; }
@@ -323,7 +323,7 @@ mark { background: var(--gold-100); color: inherit; padding: 0 2px; border-radiu
 .heresy .reply { display: block; margin-top: 6px; color: var(--blue-700); font-size: .86rem; }
 
 /* ==========================================================
-   7. RUBRIQUE 2 — CREDO (accordéons)
+   7. RUBRIQUE 2 : CREDO (accordéons)
    ========================================================== */
 .credo-tools { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 26px; }
 .accordion { max-width: 880px; margin: 0 auto; display: grid; gap: 12px; }
@@ -352,7 +352,7 @@ mark { background: var(--gold-100); color: inherit; padding: 0 2px; border-radiu
 .creed-full .creed-text p { margin: 0 0 .5em; }
 
 /* ==========================================================
-   8. RUBRIQUE 3 — SEPT CLÉS (grille + modales)
+   8. RUBRIQUE 3 : SEPT CLÉS (grille + modales)
    ========================================================== */
 .keys-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 22px; }
 .key { display: flex; flex-direction: column; scroll-margin-top: 80px; }
@@ -395,7 +395,7 @@ dialog.reader::backdrop { background: rgba(18, 40, 77, .55); backdrop-filter: bl
 .table-wrap { overflow-x: auto; }
 
 /* ==========================================================
-   9. RUBRIQUE 4 — QUESTIONS & RÉPONSES
+   9. RUBRIQUE 4 : QUESTIONS & RÉPONSES
    ========================================================== */
 .faq-tools { max-width: 880px; margin: 0 auto 22px; display: grid; gap: 14px; }
 .faq-search { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line); border-radius: var(--radius); padding: 2px 14px; background: var(--white); box-shadow: var(--shadow-sm); }
@@ -422,7 +422,7 @@ dialog.reader::backdrop { background: rgba(18, 40, 77, .55); backdrop-filter: bl
 .section-nav .prev { grid-column: 1; }
 @media (max-width: 640px) { .section-nav { grid-template-columns: 1fr; } .section-nav .next, .section-nav .prev { grid-column: 1; } .section-nav .next { order: -1; } }
 
-/* Rubrique IV — Credo en questions (catéchisme) */
+/* Rubrique IV : Credo en questions (catéchisme) */
 .filters.chapters .filter { font-size: .8rem; padding: 6px 12px; }
 .filters.chapters .filter small { display: block; font-weight: 400; font-size: .7rem; opacity: .8; letter-spacing: .02em; }
 .cat-chapter-head { max-width: 880px; margin: 0 auto 14px; padding: 16px 20px; background: var(--parchment); border: 1px solid var(--parchment-deep); border-left: 3px solid var(--gold-600); border-radius: 0 var(--radius) var(--radius) 0; }

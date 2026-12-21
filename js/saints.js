@@ -264,7 +264,7 @@ window.NEVSKY_SAINTS = {
   '8-31': [['Déposition de la Ceinture de la Mère de Dieu', 'Положение честного пояса Пресвятой Богородицы', 'Placing of the Belt of the Mother of God']],
 
   // ---------- Septembre ----------
-  '9-1': [['Début de l’année ecclésiastique (Indiction)', 'Начало индикта — церковное новолетие', 'Beginning of the Church Year (Indiction)', 1], ['Saint Syméon le Stylite', 'Прп. Симеона Столпника', 'St Symeon the Stylite']],
+  '9-1': [['Début de l’année ecclésiastique (Indiction)', 'Начало индикта - церковное новолетие', 'Beginning of the Church Year (Indiction)', 1], ['Saint Syméon le Stylite', 'Прп. Симеона Столпника', 'St Symeon the Stylite']],
   '9-2': [['Saint martyr Mamas', 'Мч. Маманта', 'Martyr Mammas'], ['Saint Jean le Jeûneur', 'Свт. Иоанна Постника', 'St John the Faster']],
   '9-3': [['Saint hiéromartyr Anthime de Nicomédie', 'Сщмч. Анфима Никомидийского', 'Hieromartyr Anthimus of Nicomedia']],
   '9-4': [['Saint hiéromartyr Babylas d’Antioche', 'Сщмч. Вавилы Антиохийского', 'Hieromartyr Babylas of Antioch'], ['Saint prophète Moïse', 'Прор. Моисея Боговидца', 'Holy Prophet Moses']],
