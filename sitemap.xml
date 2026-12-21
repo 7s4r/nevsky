@@ -178,7 +178,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/zakon-bozhij.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/orthodox-catechism.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/catechisme-orthodoxe.html"/>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -298,7 +298,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/duhovnoe-chtenie.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/spiritual-reading.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/lectures-spirituelles.html"/>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -389,6 +389,38 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/orthodox-christmas.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/noel-orthodoxe.html"/>
     <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nevsky.fr/orthodox-christianity-france.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/orthodox-christianity-france.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/orthodox-christianity-france.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nevsky.fr/orthodox-church-service-explained.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/orthodox-church-service-explained.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/orthodox-church-service-explained.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nevsky.fr/orthodox-icons-iconostasis.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/orthodox-icons-iconostasis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/orthodox-icons-iconostasis.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nevsky.fr/orthodox-liturgical-calendar.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/orthodox-liturgical-calendar.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/orthodox-liturgical-calendar.html"/>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -513,6 +545,22 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://nevsky.fr/russian-community-pau-history.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/russian-community-pau-history.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/russian-community-pau-history.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nevsky.fr/russian-orthodox-church-pau.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/russian-orthodox-church-pau.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/russian-orthodox-church-pau.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://nevsky.fr/saint-alexandre-nevsky.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://nevsky.fr/saint-alexandre-nevsky.html"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/aleksandr-nevskij.html"/>
@@ -538,7 +586,7 @@
     <xhtml:link rel="alternate" hreflang="ru" href="https://nevsky.fr/aleksandr-nevskij.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://nevsky.fr/alexander-nevsky.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nevsky.fr/saint-alexandre-nevsky.html"/>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

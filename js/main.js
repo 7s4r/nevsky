@@ -79,6 +79,11 @@ function applyI18n() {
     const key = el.getAttribute('data-i18n-href');
     if (t[currentLang][key]) el.setAttribute('href', t[currentLang][key]);
   });
+  // Textes alternatifs des images
+  document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+    const key = el.getAttribute('data-i18n-alt');
+    if (t[currentLang][key]) el.setAttribute('alt', t[currentLang][key]);
+  });
   syncLangSelect();
   window.NevskyCalendar?.render(currentLang);
 }

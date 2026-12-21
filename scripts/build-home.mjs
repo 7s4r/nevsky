@@ -21,8 +21,12 @@
  * Le script régénère aussi sitemap.xml à partir de toutes les pages du site
  * (voir scripts/sitemap.mjs) : committer également sitemap.xml.
  *
+ * Enfin, il réécrit les données structurées FAQPage des pages qui en ont
+ * (voir scripts/faq-schema.mjs) à partir de leurs questions visibles.
+ *
  * Principe : chaque élément portant data-i18n="clé" reçoit le texte traduit,
- * chaque data-i18n-href="clé" reçoit le lien traduit, et l'en-tête (<title>,
+ * chaque data-i18n-href="clé" reçoit le lien traduit, chaque data-i18n-alt="clé"
+ * le texte alternatif traduit de l'image, et l'en-tête (<title>,
  * description, Open Graph, canonical, langue) est adapté. Les visiteurs et
  * les moteurs de recherche reçoivent ainsi directement la bonne langue,
  * sans attendre le JavaScript.
@@ -34,6 +38,7 @@ import vm from 'node:vm';
 import { lectures, HOME_COUNT } from '../data/lectures.mjs';
 import { buildSitemap } from './sitemap.mjs';
 import { newsSection, buildNewsPages } from './news.mjs';
+import { buildFaqSchemas } from './faq-schema.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const sandbox = { window: {} };
@@ -135,6 +140,11 @@ function translate(html, dict) {
     startTag.lastIndex = pos;
   }
   out += html.slice(pos);
+  // Textes alternatifs des images traduits (data-i18n-alt="clé")
+  out = out.replace(/<img\b[^>]*\bdata-i18n-alt="([^"]+)"[^>]*>/g, (tag, k) => {
+    if (!dict[k]) { missing.add(k); return tag; }
+    return tag.replace(/(\s)alt="[^"]*"/, `$1alt="${escAttr(dict[k])}"`);
+  });
   // Liens traduits sur des éléments sans data-i18n
   out = out.replace(/<([a-zA-Z]+)\b([^>]*?)\bdata-i18n-href="([^"]+)"([^>]*)>/g, (tag, n, a, k) =>
     (/data-i18n="/.test(tag) || !dict[k]) ? tag : tag.replace(/\bhref="[^"]*"/, `href="${escAttr(dict[k])}"`));
@@ -160,4 +170,5 @@ for (const [lang, page] of Object.entries(PAGES)) {
 }
 
 buildNewsPages(root);
+buildFaqSchemas(root);
 buildSitemap(root);
