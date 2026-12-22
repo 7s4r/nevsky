@@ -1,6 +1,6 @@
 // Formulaire de contact : envoie le message à la boîte de la paroisse
 // par le serveur SMTP d'OVH. Variables d'environnement (réglages Vercel) :
-//   SMTP_USER   adresse de la boîte d'envoi (ex. contact@nevsky.fr)
+//   SMTP_USER   adresse de la boîte d'envoi de la paroisse (OVH)
 //   SMTP_PASS   son mot de passe
 //   SMTP_HOST   facultatif, ssl0.ovh.net par défaut
 //   SMTP_PORT   facultatif, 465 par défaut (SSL)

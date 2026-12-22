@@ -216,14 +216,3 @@ newsletterForm.addEventListener('submit', function (e) {
     }, 10000);
   });
 });
-
-(function () {
-  var el = document.getElementById('contactEmail');
-  if (!el) return;
-  var u = el.getAttribute('data-user');
-  var d = el.getAttribute('data-domain');
-  if (!u || !d) return;
-  var addr = u + '@' + d;
-  el.textContent = addr;
-  el.setAttribute('href', 'mailto:' + addr);
-})();
