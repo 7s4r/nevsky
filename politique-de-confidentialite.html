@@ -84,7 +84,7 @@
         </ul>
 
         <h2>Responsable du traitement</h2>
-        <p>Association culturelle orthodoxe russe Saint-Alexandre-Nevsky, 18 rue Jean-Réveil, 64000 Pau, France. Contact : <a class="js-email" href="#" rel="nofollow" data-user="contact" data-domain="nevsky.fr">contact [at] nevsky [dot] fr</a>, +33 (0)5 59 02 58 46.</p>
+        <p>Association culturelle orthodoxe russe Saint-Alexandre-Nevsky, 18 rue Jean-Réveil, 64000 Pau, France. Contact : <a href="/#contact">formulaire de contact</a>, +33 (0)5 59 02 58 46.</p>
         <p>Personne à contacter pour les questions relatives aux données personnelles : le président de l’association, en sa qualité de représentant légal. L’association n’est pas tenue de désigner un délégué à la protection des données.</p>
 
         <h2>Données recueillies et finalités</h2>
@@ -104,7 +104,7 @@
           <li><strong>Finalité</strong> : vous envoyer les annonces de la paroisse, les horaires des offices et les événements.</li>
           <li><strong>Base légale</strong> : votre consentement (article 6.1.a du RGPD), que vous pouvez retirer à tout moment.</li>
           <li><strong>Durée de conservation</strong> : jusqu’à votre désinscription. Les adresses inactives sont supprimées après 3 ans sans ouverture ni contact.</li>
-          <li><strong>Désinscription</strong> : lien de désinscription présent dans chaque envoi, ou simple demande à <a class="js-email" href="#" rel="nofollow" data-user="contact" data-domain="nevsky.fr">contact [at] nevsky [dot] fr</a>.</li>
+          <li><strong>Désinscription</strong> : lien de désinscription présent dans chaque envoi, ou simple demande par le <a href="/#contact">formulaire de contact</a>.</li>
         </ul>
 
         <h3>Dons</h3>
@@ -114,7 +114,7 @@
         <p>Vos données sont destinées aux seuls membres de la paroisse chargés de vous répondre ou d’envoyer la newsletter. Pour fonctionner, le site s’appuie sur les prestataires suivants :</p>
         <ul>
           <li><strong>Web3Forms</strong> : transmet par e-mail à la paroisse les messages du formulaire de contact et les inscriptions à la newsletter.</li>
-          <li><strong>Messagerie de l’association</strong> : OVHcloud (France), qui héberge la boîte <a class="js-email" href="#" rel="nofollow" data-user="contact" data-domain="nevsky.fr">contact [at] nevsky [dot] fr</a>.</li>
+          <li><strong>Messagerie de l’association</strong> : OVHcloud (France), qui héberge la boîte de réception de la paroisse.</li>
           <li><strong>Brevo</strong> (France) : envoi de la newsletter. Brevo conserve la liste des abonnés. L’ouverture des messages n’est mesurée que pour repérer les adresses inactives, sans autre usage (statistiques, profilage ou ciblage).</li>
           <li><strong>Hébergement</strong> : GitHub, Inc. (États-Unis). Comme tout hébergeur, il reçoit l’adresse IP des visiteurs pour afficher les pages et assurer la sécurité du service.</li>
           <li><strong>OpenStreetMap</strong> (OpenStreetMap Foundation, Royaume-Uni) : la carte de la page d’accueil est chargée depuis openstreetmap.org, qui reçoit votre adresse IP.</li>
@@ -130,7 +130,7 @@
 
         <h2>Vos droits</h2>
         <p>Vous disposez d’un droit d’accès, de rectification, d’effacement, de limitation et d’opposition sur vos données, ainsi que d’un droit à la portabilité. Lorsque le traitement repose sur votre consentement (newsletter), vous pouvez le retirer à tout moment. Vous pouvez aussi définir des directives relatives au sort de vos données après votre décès.</p>
-        <p>Pour exercer ces droits, écrivez à <a class="js-email" href="#" rel="nofollow" data-user="contact" data-domain="nevsky.fr">contact [at] nevsky [dot] fr</a> ou par courrier à l’adresse de l’association. Nous vous répondrons dans un délai d’un mois.</p>
+        <p>Pour exercer ces droits, écrivez-nous par le <a href="/#contact">formulaire de contact</a> ou par courrier à l’adresse de l’association. Nous vous répondrons dans un délai d’un mois.</p>
         <p>Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la <a href="https://www.cnil.fr/fr/plaintes" rel="noopener">CNIL</a> (Commission nationale de l’informatique et des libertés).</p>
 
         <h2>Sécurité</h2>
@@ -139,7 +139,7 @@
         <h2>Modifications</h2>
         <p>Cette politique peut être mise à jour, par exemple si le site propose de nouveaux services. La date de dernière mise à jour figure ci-dessous. Voir aussi les <a href="mentions-legales.html">mentions légales</a>.</p>
 
-        <p class="updated">Dernière mise à jour : 14 décembre 2026.</p>
+        <p class="updated">Dernière mise à jour : 22 décembre 2026.</p>
       </div>
     </section>
   </main>
@@ -158,13 +158,5 @@
   </button>
 
   <script src="js/priere.js" defer></script>
-  <script>
-    // Adresse e-mail reconstituée au chargement, pour qu'elle ne figure pas en clair dans le code (robots)
-    document.querySelectorAll('.js-email').forEach(function (a) {
-      var m = a.getAttribute('data-user') + '@' + a.getAttribute('data-domain');
-      a.href = 'mailto:' + m;
-      a.textContent = m;
-    });
-  </script>
 </body>
 </html>

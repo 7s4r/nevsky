@@ -78,8 +78,9 @@ npx terser js/saints.js -o js/saints.min.js --compress --mangle
 
 `mentions-legales.html` (LCEN art. 6) et `politique-de-confidentialite.html`
 (RGPD) sont liées depuis le pied de page de toutes les pages. Elles sont en
-`noindex` (hors du sitemap) et l’adresse e-mail y est reconstituée en JavaScript
-pour ne pas figurer en clair dans le code. Toute nouvelle page doit reprendre
+`noindex` (hors du sitemap) et ne contiennent pas l’adresse e-mail de la paroisse :
+pour éviter le spam, aucune page ne doit l’afficher, même masquée en JavaScript ; on
+renvoie au formulaire de contact (`/#contact`). Toute nouvelle page doit reprendre
 ces deux liens dans son pied de page, et la politique de confidentialité doit
 être mise à jour si un service tiers (statistiques, vidéo, formulaire…) est ajouté.
 
